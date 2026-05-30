@@ -1,0 +1,25 @@
+# Players with this permission are ignored by the restriction checks.
+bypass-permission: "chrizhenchantrestriction.bypass"
+
+# Scan every online player's inventory this often, in seconds.
+# Set to 0 for event-only mode, which is best for large servers.
+# Event checks still run when players join, click inventories, pick up items, and change held item.
+scan-interval-seconds: 0
+
+# Show a title/subtitle and play a sound when an item is corrected.
+# Text supports MiniMessage plus common Birdflop outputs:
+# <#rrggbb>, &#rrggbb, &x&r&r&g&g&b&b, and legacy codes like &l.
+notify-player: true
+
+notification:
+  title: "&#ff4d5e&lEnchant Restricted"
+  subtitle: "&#b8c0ccYour item was restored to &#ffffffvanilla limits&#b8c0cc."
+  fade-in-ticks: 10
+  stay-ticks: 50
+  fade-out-ticks: 15
+  sound: "minecraft:block.anvil.use"
+  sound-volume: 0.7
+  sound-pitch: 1.25
+
+# Include stored enchantments on items such as enchanted books.
+check-stored-enchants: true

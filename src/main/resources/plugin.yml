@@ -1,0 +1,10 @@
+name: ChrizhEnchatnRestriction
+version: ${version}
+main: com.chrizh.enchantrestriction.ChrizhEnchantRestrictionPlugin
+api-version: '1.21'
+author: Chrizh
+description: Restricts item enchantments to vanilla Minecraft maximum levels.
+permissions:
+  chrizhenchantrestriction.bypass:
+    description: Allows a player to keep enchantments above vanilla maximum levels.
+    default: op
